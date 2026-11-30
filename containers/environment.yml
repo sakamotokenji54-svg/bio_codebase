@@ -1,0 +1,21 @@
+name: bio_codebase
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scanpy
+  - leidenalg
+  - pytest
+  - fastqc
+  - fastp
+  - salmon
+  - multiqc
+  - r-base=4.3
+  - r-optparse
+  - r-ggplot2
+  - bioconductor-deseq2
+  - bioconductor-tximport
+  - bioconductor-apeglm
